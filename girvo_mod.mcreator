@@ -530,9 +530,9 @@
       "registry_name": "kirite_sword",
       "metadata": {
         "files": [
-          "src/main/resources/assets/girvo_mod/models/item/kirite_sword.json",
           "src/main/java/net/mcreator/girvomod/item/KiriteSwordItem.java",
-          "src/main/resources/assets/girvo_mod/items/kirite_sword.json"
+          "src/main/resources/assets/girvo_mod/items/kirite_sword.json",
+          "src/main/resources/assets/girvo_mod/models/item/kirite_sword.json"
         ]
       }
     },
@@ -559,6 +559,42 @@
         "files": [
           "src/main/resources/data/girvo_mod/advancement/recipes/kirite_sword_recipe.json",
           "src/main/resources/data/girvo_mod/recipe/kirite_sword_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "KiritaDeenchant",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kirita_deenchant",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/girvomod/procedures/KiritaDeenchantProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "KiritaDeenchantAxe",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kirita_deenchant_axe",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/girvomod/procedures/KiritaDeenchantAxeProcedure.java"
         ]
       }
     }
@@ -651,14 +687,14 @@
   },
   "metadata": {
     "files": [
-      "src/main/java/net/mcreator/girvomod/GirvoModMod.java",
-      "src/main/resources/pack.mcmeta",
-      "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/net/mcreator/girvomod/init/GirvoModModTabs.java",
+      "src/main/java/net/mcreator/girvomod/GirvoModMod.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta",
       "src/main/java/net/mcreator/girvomod/init/GirvoModModBlocks.java",
       "src/main/java/net/mcreator/girvomod/init/GirvoModModItems.java",
-      "src/main/java/net/mcreator/girvomod/init/GirvoModModEntityRenderers.java",
-      "src/main/java/net/mcreator/girvomod/init/GirvoModModEntities.java"
+      "src/main/java/net/mcreator/girvomod/init/GirvoModModEntities.java",
+      "src/main/java/net/mcreator/girvomod/init/GirvoModModEntityRenderers.java"
     ]
   },
   "foldersRoot": {
